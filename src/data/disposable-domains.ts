@@ -4290,7 +4290,6 @@ export const DEFAULT_BLOCKED_DOMAINS = new Set<string>([
 	"xjoi.com",
 	"xkx.me",
 	"xl.cx",
-	"xmail.com",
 	"xmailer.be",
 	"xmailtm.com",
 	"xmaily.com",
